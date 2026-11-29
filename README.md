@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Victor Uzunov — Platform Engineer and Software Engineer" src="assets/banner-light.svg" width="100%">
+  <img alt="Victor Uzunov — Platform Engineering Specialist and Software Engineer" src="assets/banner-light.svg" width="100%">
 </picture>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-uzunov-aa8b53306)
@@ -14,7 +14,7 @@
 
 ## About
 
-Platform Engineering Specialist at **SAP** (Sofia), building on a path from Go and Java intern to software developer to platform engineer. I work on cloud infrastructure and platform architecture with Go, Kubernetes, Kafka and Redis, and care about reliable delivery and secure-by-default systems.
+Platform Engineering Specialist at **SAP** (Sofia), building on a path from Go and Java intern to software developer to platform engineering specialist. I work on cloud infrastructure and platform architecture with Go, Kubernetes, Kafka and Redis, and care about reliable delivery and secure-by-default systems.
 
 Software engineering graduate, now pursuing an M.Sc. in Cybersecurity at the Faculty of Mathematics and Informatics, Sofia University. Outside of engineering I play water polo at the national level.
 
