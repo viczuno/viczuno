@@ -1,66 +1,85 @@
-<h1 align="center">Hi 👋, I'm Victor Uzunov</h1>
-<h3 align="center">A software engineering student at Faculty of Mathematics and Informatics</h3>
-<img align="right" alt="Coding" width="400" 
-src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=victor-uzunov&label=Profile%20views&color=0e75b6&style=flat" alt="victor-uzunov" /> </p>
+<div align="center">
 
-- 🌱 I just love coding and solving problems :)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img alt="Victor Uzunov — Platform Engineer and Software Engineer" src="assets/banner-light.svg" width="100%">
+</picture>
 
-- 👨‍💻 Golang developer. Because life is too short for slow compile times and complex inheritance trees. 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-uzunov-aa8b53306)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:uzunovvictor@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/viczuno)
 
-- 📫 How to reach me **uzunovvictor@gmail.com**
+</div>
 
-- ⚡ Fun fact - I am national waterpolo player
+## About
 
-### 🛠️ Tech Stack
+Platform Engineering Specialist at **SAP** (Sofia), building on a path from Go and Java intern to software developer to platform engineer. I work on cloud infrastructure and platform architecture with Go, Kubernetes, Kafka and Redis, and care about reliable delivery and secure-by-default systems.
+
+Software engineering graduate, now pursuing an M.Sc. in Cybersecurity at the Faculty of Mathematics and Informatics, Sofia University. Outside of engineering I play water polo at the national level.
+
+## Experience
+
+| Role | When | Focus |
+| --- | --- | --- |
+| **Platform Engineering Specialist** · SAP | Apr 2026 – Present | Platform architecture, software and cloud infrastructure, Kafka, Redis |
+| **Software Developer Associate** · SAP | Jan 2025 – Apr 2026 | Go services, Kubernetes, GraphQL |
+| **Software Developer Intern (Java / Go)** · SAP | Jul 2024 – Jan 2025 | REST APIs, PostgreSQL, Linux, Postman |
+
+## Focus areas
+
+| Backend | Platform | Security |
+| --- | --- | --- |
+| Go services, REST and GraphQL APIs, PostgreSQL, SQL | Kubernetes, Docker, Helm, Istio, Kafka, Redis, GitHub Actions | Cybersecurity, network security, malware analysis (M.Sc.) |
+
+## Tech stack
 
 **Languages**
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Go](https://skillicons.dev/icons?i=go,java,c,cpp,cs,js,ts&perline=7)
 
-**Cloud & DevOps**
+**Platform & cloud**
 
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Platform](https://skillicons.dev/icons?i=kubernetes,docker,helm,kafka,redis,linux,git,githubactions&perline=8)
 
-**Databases**
+**Data & APIs**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Data](https://skillicons.dev/icons?i=postgres,mysql,graphql,nextjs,postman&perline=5)
 
-**Tools**
+## Featured projects
 
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+### [go-crypto-bot](https://github.com/viczuno/go-crypto-bot)
 
-### 🤝 Connect with me
+Market analytics platform: Go ingestion and technical indicators, PostgreSQL-backed history, and a Next.js dashboard. Includes indicator and ingestion tests, migrations and scheduled workflows.
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/victor-uzunov" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:uzunovvictor@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://instagram.com/viczuno" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://fb.com/victor-uzunov" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-</p>
+`Go` `TypeScript` `Next.js` `PostgreSQL` `GitHub Actions`
 
+</td>
+<td width="50%" valign="top">
+
+### [todo-list](https://github.com/viczuno/todo-list)
+
+Go task-management backend with separate REST and GraphQL services, GitHub OAuth, JWT refresh tokens and role-based access control. Docker and Helm assets deploy to Kubernetes with Istio.
+
+`Go` `PostgreSQL` `GraphQL` `Docker` `Kubernetes` `Helm` `Istio`
+
+</td>
+</tr>
+</table>
+
+## Languages & education
+
+- **English:** Cambridge English Advanced (C1), 2022
+- **Education:** M.Sc. Cybersecurity (in progress), Sofia University St. Kliment Ohridski, FMI; High School of Mathematics and Natural Sciences, Burgas
+
+## Contribution activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/viczuno/viczuno/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/viczuno/viczuno/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/viczuno/viczuno/output/github-contribution-grid-snake.svg">
+  <img alt="Animated snake tracing my GitHub contribution grid" src="https://raw.githubusercontent.com/viczuno/viczuno/output/github-contribution-grid-snake.svg">
 </picture>
