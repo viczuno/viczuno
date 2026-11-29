@@ -26,7 +26,7 @@ Software engineering graduate, now pursuing an M.Sc. in Cybersecurity at the Fac
 
 **Platform & cloud**
 
-![Platform](https://skillicons.dev/icons?i=kubernetes,docker,helm,kafka,redis,linux,git,githubactions&perline=8)
+![Platform](https://skillicons.dev/icons?i=kubernetes,docker,kafka,redis,linux,git,githubactions&perline=7)
 
 **Data & APIs**
 
